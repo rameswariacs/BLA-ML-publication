@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Manuscript Figure 6, redrawn for the second revision.
+Manuscript Figure 6.
 
 Reviewer 1 asked for a more compact layout: the previous version was a tall
 4 x 2 stack with a lot of empty space, which would leave the labels unreadable
