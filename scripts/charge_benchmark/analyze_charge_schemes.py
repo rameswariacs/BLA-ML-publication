@@ -1,7 +1,5 @@
 #!/usr/bin/env python3
 """
-Recompute the electrostatic correction under four charge schemes (Reviewer 1.4).
-
 WHAT IT DOES
 ------------
 Parses the ORCA outputs from the benchmark, extracts Mulliken, Loewdin,
