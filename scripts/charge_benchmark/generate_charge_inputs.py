@@ -1,7 +1,5 @@
 #!/usr/bin/env python3
 """
-Generate ORCA inputs for the charge-scheme benchmark (Reviewer 1, comment 4).
-
 WHY
 ---
 The electrostatically corrected SOMO-SOMO energy uses an interfragment Coulomb
